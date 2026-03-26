@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Social Growth — El programa para construir marcas personales de alto impacto en redes sociales." />
+  <title>Social Growth — Marca Personal de Alto Impacto</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/shared/css/base.css" />
+  <link rel="stylesheet" href="/brands/social-growth/css/theme.css" />
+
+  <!-- Favicons -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+</head>
+
+<body>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="site-nav" aria-label="Principal">
+    <span class="nav-logo">Social Growth</span>
+    <a href="#cta-section" class="nav-cta">Trabajemos →</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════
+       01 — HERO / PORTADA
+       ═══════════════════════════════════════════ -->
+  <section class="section hero" id="hero" style="justify-content:center; min-height:100vh; position:relative; overflow:hidden;">
+
+    <!-- Background glow -->
+    <div class="hero__bg-glow" style="
+      position:absolute; inset:0; pointer-events:none;
+      background: radial-gradient(ellipse 70% 60% at 50% 20%, rgba(201,168,76,0.07) 0%, transparent 70%);
+      z-index:0;
+    "></div>
+
+    <!-- Grid pattern -->
+    <div style="
+      position:absolute; inset:0; pointer-events:none; z-index:0; opacity:0.03;
+      background-image: linear-gradient(var(--color-gold) 1px, transparent 1px),
+                        linear-gradient(90deg, var(--color-gold) 1px, transparent 1px);
+      background-size: 60px 60px;
+    "></div>
+
+    <div class="container" style="position:relative; z-index:1;">
+      <div style="max-width:800px;">
+        <div class="hero__eyebrow">Programa de Marca Personal</div>
+
+        <h1 class="hero__title">
+          Conviértete<br>
+          en un<br>
+          <em class="hero__title-accent">referente</em>
+        </h1>
+
+        <p class="hero__subtitle">
+          El sistema probado para construir tu marca personal de alto impacto en TikTok, Instagram y YouTube, y convertir seguidores en clientes.
+        </p>
+
+        <div class="hero__ctas" style="display:flex; gap:1rem; flex-wrap:wrap;">
+          <a href="#system-section" class="btn-primary">Ver el Sistema ↓</a>
+          <a href="#cta-section" class="btn-secondary">Quiero trabajar contigo</a>
+        </div>
+
+        <div style="margin-top:3rem; display:flex; gap:1rem; flex-wrap:wrap;">
+          <span class="platform-tag">📱 TikTok</span>
+          <span class="platform-tag">📸 Instagram</span>
+          <span class="platform-tag">▶️ YouTube</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating badge -->
+    <div style="
+      position:absolute; right:clamp(1.5rem,5vw,5rem); top:50%;
+      transform:translateY(-50%);
+      display:flex; flex-direction:column; gap:1rem; z-index:1;
+    " class="hero-badges">
+      <div class="badge">✦ Marca Personal</div>
+      <div class="badge">✦ Contenido Viral</div>
+      <div class="badge">✦ Autoridad Digital</div>
+    </div>
+
+    <div class="hero__scroll-hint">Scroll</div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       02 — PROBLEMA ACTUAL
+       ═══════════════════════════════════════════ -->
+  <section class="section section--dark-alt" id="problem-section">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">El Problema</span>
+        <h2 class="section-title">La mayoría de los<br>profesionales son<br><em>invisibles</em> en internet</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          Tienes años de experiencia, dominas tu área, ofreces un servicio de calidad. Pero en el mundo digital, si no apareces, no existes.
+        </p>
+      </div>
+
+      <div class="grid-2" id="problems-grid" data-stagger="0.1">
+        <!-- Populated by JS from JSON -->
+        <div class="problem-card fade-in">
+          <span class="card-icon">👁️</span>
+          <h3 class="card-title">Invisible en internet</h3>
+          <p class="card-desc">Tienes el talento pero nadie lo ve. Tu competencia aparece primero en Google y redes.</p>
+        </div>
+        <div class="problem-card fade-in">
+          <span class="card-icon">😰</span>
+          <h3 class="card-title">Miedo a la cámara</h3>
+          <p class="card-desc">Sabes que deberías publicar pero el bloqueo mental te paraliza cada vez que intentas.</p>
+        </div>
+        <div class="problem-card fade-in">
+          <span class="card-icon">📉</span>
+          <h3 class="card-title">Sin sistema de contenido</h3>
+          <p class="card-desc">Publicas de vez en cuando sin estrategia y el algoritmo te ignora.</p>
+        </div>
+        <div class="problem-card fade-in">
+          <span class="card-icon">💸</span>
+          <h3 class="card-title">Clientes que no llegan</h3>
+          <p class="card-desc">Tu agenda depende del boca a boca. No tienes un canal digital que trabaje 24/7 por ti.</p>
+        </div>
+      </div>
+
+      <div class="quote-block" style="margin-top:3rem; max-width:640px;">
+        <p class="quote-text">"El mundo no recompensa al más talentoso. Recompensa al más visible."</p>
+        <p class="quote-source">— Principio del Marketing Digital</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       03 — OPORTUNIDAD DEL MUNDO DIGITAL
+       ═══════════════════════════════════════════ -->
+  <section class="section" id="opportunity-section">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">La Oportunidad</span>
+        <h2 class="section-title">El mundo digital<br>es el terreno de<br><em>juego más grande</em></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          Nunca en la historia hubo una herramienta tan poderosa para construir autoridad, llegar a millones y conseguir clientes sin invertir en publicidad tradicional.
+        </p>
+      </div>
+
+      <div class="grid-4" id="opportunity-grid">
+        <div class="opportunity-stat fade-in">
+          <span class="opportunity-number">4.9B</span>
+          <p class="opportunity-label">usuarios en redes sociales globalmente</p>
+        </div>
+        <div class="opportunity-stat fade-in">
+          <span class="opportunity-number">73%</span>
+          <p class="opportunity-label">investiga en redes antes de contratar</p>
+        </div>
+        <div class="opportunity-stat fade-in">
+          <span class="opportunity-number">10x</span>
+          <p class="opportunity-label">más confianza genera la marca personal vs publicidad</p>
+        </div>
+        <div class="opportunity-stat fade-in">
+          <span class="opportunity-number">$0</span>
+          <p class="opportunity-label">costo de entrada para empezar a posicionarte hoy</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       04 — EL PODER DE LAS REDES HOY
+       ═══════════════════════════════════════════ -->
+  <section class="section section--dark-alt" id="power-section">
+    <div class="container" style="display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center;">
+      <div>
+        <span class="section-label">El Poder de las Redes</span>
+        <h2 class="section-title">Una persona.<br>Un teléfono.<br><em>Millones</em> de vistas.</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle" style="max-width:100%;">
+          Las redes sociales han democratizado la fama y la autoridad. Ya no necesitas un canal de TV, una editorial o una agencia de publicidad millonaria. Solo necesitas un sistema.
+        </p>
+
+        <div style="margin-top:2rem; display:flex; flex-direction:column; gap:1rem;">
+          <div class="checklist">
+            <div class="checklist-item">Un video puede conseguirte más clientes que 6 meses de publicidad</div>
+            <div class="checklist-item">El algoritmo premia la constancia, no el presupuesto</div>
+            <div class="checklist-item">Tu audiencia es un activo que nadie puede quitarte</div>
+            <div class="checklist-item">La confianza se construye con contenido, no con anuncios</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:2rem; align-items:center;">
+        <!-- Phone mockup illustration -->
+        <div class="phone-mockup" style="margin:0 auto;">
+          <div class="phone__screen" style="background:linear-gradient(180deg,#0f0f0f,#1a1a1a); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1.5rem; padding:2rem; padding-top:3rem;">
+            <div style="text-align:center;">
+              <div style="font-size:3rem; margin-bottom:0.5rem;">📈</div>
+              <div style="font-family:var(--font-display); font-size:2rem; color:var(--color-gold); font-weight:900;">+847K</div>
+              <div style="font-size:0.65rem; color:var(--color-muted); text-transform:uppercase; letter-spacing:0.1em;">Vistas orgánicas</div>
+            </div>
+            <div style="width:100%; background:rgba(201,168,76,0.1); border-radius:4px; overflow:hidden;">
+              <div style="height:4px; background:var(--color-gold); width:84%;"></div>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.5rem; width:100%;">
+              <div style="background:rgba(255,255,255,0.04); border-radius:6px; padding:0.75rem; text-align:center;">
+                <div style="font-family:var(--font-display); font-size:1.1rem; color:var(--color-white); font-weight:700;">12K</div>
+                <div style="font-size:0.6rem; color:var(--color-muted);">Seguidores</div>
+              </div>
+              <div style="background:rgba(255,255,255,0.04); border-radius:6px; padding:0.75rem; text-align:center;">
+                <div style="font-family:var(--font-display); font-size:1.1rem; color:var(--color-gold); font-weight:700;">8.4%</div>
+                <div style="font-size:0.6rem; color:var(--color-muted);">Engagement</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p style="font-size:0.75rem; color:var(--color-muted); text-align:center; font-family:var(--font-mono); letter-spacing:0.1em;">RESULTADOS REALES DE CLIENTES</p>
+      </div>
+    </div>
+
+    <style>
+      @media(max-width:768px) {
+        #power-section .container { grid-template-columns:1fr !important; gap:3rem !important; }
+      }
+    </style>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       05 — MI HISTORIA Y CREDIBILIDAD
+       ═══════════════════════════════════════════ -->
+  <section class="section" id="credentials-section">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">Mi Historia</span>
+        <h2 class="section-title">Las redes sociales<br>me abrieron puertas<br><em>inimaginables</em></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          No te enseño teoría. Te enseño lo que me funcionó a mí y a mis clientes. Aquí están las puertas que se abrieron gracias a construir una presencia digital estratégica.
+        </p>
+      </div>
+
+      <div class="grid-2" id="credentials-grid">
+        <div class="credential-item fade-in">
+          <div class="credential-icon">📺</div>
+          <div class="credential-content">
+            <h3 class="credential-title">Chilevisión me llamó</h3>
+            <p class="credential-desc">Gracias al posicionamiento en redes sociales, el canal nacional se acercó para una colaboración. Las redes me convirtieron en una fuente de autoridad para los medios.</p>
+          </div>
+        </div>
+        <div class="credential-item fade-in">
+          <div class="credential-icon">🎙️</div>
+          <div class="credential-content">
+            <h3 class="credential-title">Entrevisté a Martín de los Santos</h3>
+            <p class="credential-desc">Logré entrevistar al hombre más buscado en Chile. Mi marca personal me dio el acceso que ningún currículum hubiera podido conseguir.</p>
+          </div>
+        </div>
+        <div class="credential-item fade-in">
+          <div class="credential-icon">⚖️</div>
+          <div class="credential-content">
+            <h3 class="credential-title">Abogado que consiguió clientes viral</h3>
+            <p class="credential-desc">Trabajé con un abogado penalista que logró videos virales en TikTok y comenzó a recibir consultas directamente desde redes sociales.</p>
+          </div>
+        </div>
+        <div class="credential-item fade-in">
+          <div class="credential-icon">🌟</div>
+          <div class="credential-content">
+            <h3 class="credential-title">Figuras públicas confían en mi trabajo</h3>
+            <p class="credential-desc">He gestionado la presencia digital de artistas, emprendedores y profesionales de alto perfil, desarrollando estrategias que generan impacto real.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Services strip -->
+      <div style="margin-top:3rem; padding:2rem; background:var(--color-surface); border:1px solid var(--color-border); border-radius:6px;">
+        <p style="font-family:var(--font-mono); font-size:0.7rem; color:var(--color-gold); letter-spacing:0.2em; margin-bottom:1rem; text-transform:uppercase;">Lo que hago</p>
+        <div class="platform-strip">
+          <span class="platform-tag">✂️ Edición Profesional</span>
+          <span class="platform-tag">✍️ Guiones & Contenido</span>
+          <span class="platform-tag">🎯 Estrategia Digital</span>
+          <span class="platform-tag">🚀 Viralización</span>
+          <span class="platform-tag">📊 Campañas Publicitarias</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       06 — KPI / NÚMEROS
+       ═══════════════════════════════════════════ -->
+  <section class="section section--surface" id="kpi-section">
+    <div class="container">
+      <div style="text-align:center; margin-bottom:4rem;">
+        <span class="section-label">Los Números</span>
+        <h2 class="section-title">Resultados que<br>hablan <em>solos</em></h2>
+      </div>
+
+      <div class="kpi-grid" id="kpi-grid">
+        <div class="kpi-item">
+          <span class="kpi-value" data-counter="850000" data-suffix="+">0</span>
+          <p class="kpi-label">Vistas en TikTok</p>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-value" data-counter="3" data-suffix="">0</span>
+          <p class="kpi-label">Medios de comunicación</p>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-value" data-counter="47" data-suffix="+">0</span>
+          <p class="kpi-label">Clientes posicionados</p>
+        </div>
+        <div class="kpi-item">
+          <span class="kpi-value" data-counter="5" data-suffix="x">0</span>
+          <p class="kpi-label">Crecimiento promedio</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       07 — CASOS REALES
+       ═══════════════════════════════════════════ -->
+  <section class="section" id="cases-section">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">Casos Reales</span>
+        <h2 class="section-title">Personas reales.<br><em>Resultados</em> reales.</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          No hablo de posibilidades. Muestro lo que ya pasó con personas exactamente en tu situación.
+        </p>
+      </div>
+
+      <div class="grid-3" id="cases-grid">
+        <div class="case-card fade-in">
+          <div class="case-metric">12K</div>
+          <div class="case-metric-label">seguidores en 3 meses</div>
+          <h3 class="case-name">Abogado Penalista</h3>
+          <span class="case-niche">Derecho Penal</span>
+          <p class="case-result">De 0 a 12K seguidores en 90 días. 3 clientes cerrados directamente desde TikTok.</p>
+        </div>
+        <div class="case-card fade-in">
+          <div class="case-metric">100%</div>
+          <div class="case-metric-label">talleres llenos orgánicamente</div>
+          <h3 class="case-name">Coach de Vida</h3>
+          <span class="case-niche">Desarrollo Personal</span>
+          <p class="case-result">Posicionada como referente. Llena sus talleres vía Instagram sin pauta publicitaria.</p>
+        </div>
+        <div class="case-card fade-in">
+          <div class="case-metric">400K</div>
+          <div class="case-metric-label">vistas en un solo video</div>
+          <h3 class="case-name">Dueño de Negocio</h3>
+          <span class="case-niche">Gastronomía</span>
+          <p class="case-result">Video viral con 400K vistas. Generó fila de espera en su local durante semanas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       08 — QUÉ ES UNA MARCA PERSONAL
+       ═══════════════════════════════════════════ -->
+  <section class="section section--dark-alt" id="brand-section">
+    <div class="container" style="display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center;">
+      <div>
+        <span class="section-label">Marca Personal</span>
+        <h2 class="section-title">No es solo<br>una foto de perfil.<br>Es tu <em>reputación</em>.</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle" style="max-width:100%;">
+          Una marca personal de alto impacto es la combinación de tu identidad, tu mensaje, tu contenido y tu posicionamiento. Es lo que la gente piensa cuando escucha tu nombre.
+        </p>
+        <div style="margin-top:2rem;" class="checklist">
+          <div class="checklist-item">Tu historia única y diferenciadora</div>
+          <div class="checklist-item">Tu propuesta de valor irrepetible</div>
+          <div class="checklist-item">Tu audiencia ideal claramente definida</div>
+          <div class="checklist-item">Tu sistema de contenido consistente</div>
+          <div class="checklist-item">Tu posicionamiento como autoridad en tu nicho</div>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:1.5rem;">
+        <div style="background:var(--color-surface); border:1px solid var(--color-border); border-radius:8px; padding:2rem;">
+          <div style="display:flex; align-items:center; gap:1rem; margin-bottom:1.25rem;">
+            <div style="width:44px; height:44px; border-radius:50%; background:linear-gradient(135deg, var(--color-gold), var(--color-gold-light)); display:flex; align-items:center; justify-content:center; font-weight:900; color:#060606; font-size:0.85rem;">TÚ</div>
+            <div>
+              <div style="font-family:var(--font-display); font-size:0.95rem; color:var(--color-white);">Tu Nombre</div>
+              <div style="font-size:0.7rem; color:var(--color-gold); letter-spacing:0.05em;">Referente en [tu industria]</div>
+            </div>
+            <div style="margin-left:auto;">
+              <span class="badge">✦ Verificado</span>
+            </div>
+          </div>
+          <div style="background:rgba(255,255,255,0.03); border-radius:6px; padding:1rem; font-size:0.85rem; color:var(--color-muted-2); line-height:1.6; font-style:italic;">
+            "Ayudo a [audiencia ideal] a lograr [resultado] sin [dolor principal]."
+          </div>
+          <div style="margin-top:1.25rem; display:flex; justify-content:space-between; font-size:0.75rem; color:var(--color-muted);">
+            <span>❤️ 4,821 likes</span>
+            <span>💬 312 comentarios</span>
+            <span>↗️ 2.1K compartidos</span>
+          </div>
+        </div>
+
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.75rem;">
+          <div style="background:var(--color-surface); border:1px solid var(--color-border); border-radius:6px; padding:1.25rem; text-align:center;">
+            <div style="font-family:var(--font-display); font-size:1.5rem; color:var(--color-gold); font-weight:900;">€</div>
+            <div style="font-size:0.75rem; color:var(--color-muted); margin-top:0.3rem;">Ingresos escalables</div>
+          </div>
+          <div style="background:var(--color-surface); border:1px solid var(--color-border); border-radius:6px; padding:1.25rem; text-align:center;">
+            <div style="font-family:var(--font-display); font-size:1.5rem; color:var(--color-gold); font-weight:900;">🏆</div>
+            <div style="font-size:0.75rem; color:var(--color-muted); margin-top:0.3rem;">Autoridad reconocida</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <style>
+      @media(max-width:768px) {
+        #brand-section .container { grid-template-columns:1fr !important; gap:3rem !important; }
+      }
+    </style>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       09 — ERRORES COMUNES
+       ═══════════════════════════════════════════ -->
+  <section class="section" id="errors-section">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">Errores Comunes</span>
+        <h2 class="section-title">Por qué la mayoría<br><em>fracasa</em> en redes</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          Estos son los errores que comete el 90% de las personas que intenta crecer en redes sin un sistema.
+        </p>
+      </div>
+
+      <div id="errors-list" style="display:flex; flex-direction:column; gap:0.75rem; max-width:720px;" data-stagger="0.08">
+        <div class="error-item">Publicar sin estrategia ni calendario editorial</div>
+        <div class="error-item">Copiar lo que hace la competencia</div>
+        <div class="error-item">Hablar de tu producto en vez de educar y entretener</div>
+        <div class="error-item">Tener miedo de mostrar tu personalidad real</div>
+        <div class="error-item">No tener un nicho claro ni mensaje diferenciador</div>
+        <div class="error-item">Ignorar los comentarios y no construir comunidad</div>
+        <div class="error-item">Abandonar antes de los 90 días críticos</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       10 — SISTEMA PASO A PASO
+       ═══════════════════════════════════════════ -->
+  <section class="section section--dark-alt" id="system-section">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">El Sistema</span>
+        <h2 class="section-title">6 pasos para<br>dominar tu<br><em>presencia digital</em></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          Un sistema probado, paso a paso, que lleva a cualquier profesional desde el anonimato hasta convertirse en referente de su industria.
+        </p>
+      </div>
+
+      <div class="step-list" id="system-steps">
+        <div class="step-item fade-in">
+          <span class="step-num">01</span>
+          <div>
+            <h3 class="step-title">Identidad de Marca</h3>
+            <p class="step-desc">Definimos tu nicho, propuesta única de valor, tono de voz y audiencia ideal.</p>
+          </div>
+        </div>
+        <div class="step-item fade-in">
+          <span class="step-num">02</span>
+          <div>
+            <h3 class="step-title">Estrategia de Contenido</h3>
+            <p class="step-desc">Creamos tu calendario editorial con formatos probados para cada plataforma.</p>
+          </div>
+        </div>
+        <div class="step-item fade-in">
+          <span class="step-num">03</span>
+          <div>
+            <h3 class="step-title">Producción & Edición</h3>
+            <p class="step-desc">Grabamos, editamos y optimizamos tu contenido para el algoritmo y la audiencia.</p>
+          </div>
+        </div>
+        <div class="step-item fade-in">
+          <span class="step-num">04</span>
+          <div>
+            <h3 class="step-title">Publicación & SEO</h3>
+            <p class="step-desc">Títulos, hashtags, horarios y descripciones optimizadas para el alcance máximo.</p>
+          </div>
+        </div>
+        <div class="step-item fade-in">
+          <span class="step-num">05</span>
+          <div>
+            <h3 class="step-title">Crecimiento & Análisis</h3>
+            <p class="step-desc">Medimos, iteramos y escalamos lo que funciona. Datos sin suposiciones.</p>
+          </div>
+        </div>
+        <div class="step-item fade-in">
+          <span class="step-num">06</span>
+          <div>
+            <h3 class="step-title">Monetización</h3>
+            <p class="step-desc">Convertimos tu audiencia en clientes con embudos simples y llamadas a la acción.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       11 — ESTRATEGIA DE CONTENIDO VIRAL
+       ═══════════════════════════════════════════ -->
+  <section class="section" id="viral-section">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">Contenido Viral</span>
+        <h2 class="section-title">La fórmula de<br>contenido que<br><em>engancha</em></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          No existe el "contenido viral por suerte". Existe el contenido diseñado con una estructura que obliga al algoritmo a distribuirlo.
+        </p>
+      </div>
+
+      <div class="grid-3" style="gap:1.5rem;" data-stagger="0.1">
+        <div class="card fade-in">
+          <span class="card-icon">🎣</span>
+          <h3 class="card-title">El Hook Perfecto</h3>
+          <p class="card-desc">Los primeros 3 segundos determinan el 80% del rendimiento. Construimos hooks que detienen el scroll y generan curiosidad inmediata.</p>
+        </div>
+        <div class="card fade-in">
+          <span class="card-icon">📖</span>
+          <h3 class="card-title">Storytelling que Conecta</h3>
+          <p class="card-desc">Las historias activan el cerebro emocional y generan retención. Usamos narrativas reales que tu audiencia siente propias.</p>
+        </div>
+        <div class="card fade-in">
+          <span class="card-icon">💡</span>
+          <h3 class="card-title">Valor Comprimido</h3>
+          <p class="card-desc">Contenido educativo o inspiracional que entrega tanto valor en tan poco tiempo que el espectador no puede evitar compartirlo.</p>
+        </div>
+        <div class="card fade-in">
+          <span class="card-icon">🔄</span>
+          <h3 class="card-title">Bucle de Retención</h3>
+          <p class="card-desc">Videos diseñados para que el espectador quiera verlos de nuevo. El loop es la señal más fuerte que puedes darle al algoritmo.</p>
+        </div>
+        <div class="card fade-in">
+          <span class="card-icon">📣</span>
+          <h3 class="card-title">CTA Estratégico</h3>
+          <p class="card-desc">Cada video tiene un propósito claro: seguir, comentar, guardar o escribirte. Nunca dejamos que el espectador se vaya sin una acción.</p>
+        </div>
+        <div class="card fade-in">
+          <span class="card-icon">📅</span>
+          <h3 class="card-title">Calendario Consistente</h3>
+          <p class="card-desc">El algoritmo premia la consistencia por encima de la perfección. Un sistema de publicación que nunca falla es la base del crecimiento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       12 — CONSTRUCCIÓN DE AUTORIDAD
+       ═══════════════════════════════════════════ -->
+  <section class="section section--dark-alt" id="authority-section">
+    <div class="container" style="display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center;">
+      <div style="display:flex; flex-direction:column; gap:1.5rem;">
+        <!-- Laptop mockup with analytics visualization -->
+        <div class="laptop-mockup">
+          <div class="laptop__screen" style="background:#0c0c0c;">
+            <div style="padding:1.5rem; display:flex; flex-direction:column; gap:1rem; height:100%;">
+              <div style="display:flex; align-items:center; gap:0.5rem; border-bottom:1px solid rgba(255,255,255,0.05); padding-bottom:0.75rem;">
+                <div style="display:flex; gap:0.3rem;">
+                  <div style="width:8px;height:8px;border-radius:50%;background:#ff5f57;"></div>
+                  <div style="width:8px;height:8px;border-radius:50%;background:#febc2e;"></div>
+                  <div style="width:8px;height:8px;border-radius:50%;background:#28c840;"></div>
+                </div>
+                <div style="flex:1; background:rgba(255,255,255,0.05); border-radius:3px; height:14px; margin-left:0.5rem; font-size:0.5rem; display:flex; align-items:center; padding:0 0.5rem; color:rgba(255,255,255,0.2); letter-spacing:0.05em;">social-growth.analytics</div>
+              </div>
+              <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:0.5rem; flex:1; align-items:center;">
+                <div style="background:rgba(201,168,76,0.08); border:1px solid rgba(201,168,76,0.15); border-radius:4px; padding:0.75rem; text-align:center;">
+                  <div style="font-family:var(--font-display);font-size:1.1rem;color:var(--color-gold);font-weight:700;">↑ 840%</div>
+                  <div style="font-size:0.5rem;color:var(--color-muted);margin-top:0.2rem;">Alcance orgánico</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.03); border-radius:4px; padding:0.75rem; text-align:center;">
+                  <div style="font-family:var(--font-display);font-size:1.1rem;color:var(--color-white);font-weight:700;">8.4%</div>
+                  <div style="font-size:0.5rem;color:var(--color-muted);margin-top:0.2rem;">Engagement rate</div>
+                </div>
+                <div style="background:rgba(255,255,255,0.03); border-radius:4px; padding:0.75rem; text-align:center;">
+                  <div style="font-family:var(--font-display);font-size:1.1rem;color:var(--color-white);font-weight:700;">3 cl.</div>
+                  <div style="font-size:0.5rem;color:var(--color-muted);margin-top:0.2rem;">Clientes cerrados</div>
+                </div>
+              </div>
+              <!-- Mini bar chart -->
+              <div style="display:flex; align-items:flex-end; gap:3px; height:50px; padding:0 0.5rem;">
+                <div style="flex:1; background:rgba(201,168,76,0.2); border-radius:2px 2px 0 0;" data-h="20%"></div>
+                <div style="flex:1; background:rgba(201,168,76,0.3); border-radius:2px 2px 0 0;" data-h="35%"></div>
+                <div style="flex:1; background:rgba(201,168,76,0.4); border-radius:2px 2px 0 0;" data-h="45%"></div>
+                <div style="flex:1; background:rgba(201,168,76,0.5); border-radius:2px 2px 0 0;" data-h="60%"></div>
+                <div style="flex:1; background:rgba(201,168,76,0.6); border-radius:2px 2px 0 0;" data-h="50%"></div>
+                <div style="flex:1; background:var(--color-gold); border-radius:2px 2px 0 0;" data-h="80%"></div>
+              </div>
+            </div>
+          </div>
+          <div class="laptop__base"></div>
+          <div class="laptop__foot"></div>
+        </div>
+
+        <script>
+          document.querySelectorAll('[data-h]').forEach(el => {
+            el.style.height = el.dataset.h;
+          });
+        </script>
+      </div>
+
+      <div>
+        <span class="section-label">Autoridad</span>
+        <h2 class="section-title">De profesional<br>a referente<br><em>indiscutible</em></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle" style="max-width:100%;">
+          La autoridad no se declara. Se construye con consistencia, valor y estrategia. Cuando eres el referente, los clientes llegan a ti.
+        </p>
+        <div style="margin-top:2rem;" class="checklist">
+          <div class="checklist-item">SEO para redes: que te encuentren cuando busquen tu especialidad</div>
+          <div class="checklist-item">Colaboraciones estratégicas que amplifican tu alcance</div>
+          <div class="checklist-item">PR digital: aparecer en medios sin pagar</div>
+          <div class="checklist-item">Contenido de opinión que posiciona tu perspectiva única</div>
+        </div>
+      </div>
+    </div>
+    <style>
+      @media(max-width:768px) {
+        #authority-section .container { grid-template-columns:1fr !important; gap:3rem !important; }
+      }
+    </style>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       13 — CONVERSIÓN DE SEGUIDORES EN CLIENTES
+       ═══════════════════════════════════════════ -->
+  <section class="section" id="conversion-section">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">Conversión</span>
+        <h2 class="section-title">Los seguidores son<br>el inicio. Los<br><em>clientes</em> son el destino.</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          Un seguidor no paga las facturas. Un cliente sí. El sistema Social Growth está diseñado para que cada pieza de contenido sea parte de un embudo de ventas natural.
+        </p>
+      </div>
+
+      <!-- Funnel visualization -->
+      <div style="max-width:600px; margin:0 auto; display:flex; flex-direction:column; gap:0; align-items:center;" data-stagger="0.1">
+        <div class="fade-in" style="background:var(--color-surface); border:1px solid var(--color-border); border-radius:6px 6px 0 0; padding:1.5rem 2rem; width:100%; text-align:center; border-bottom:none;">
+          <div style="font-size:1.5rem;">👁️</div>
+          <div style="font-family:var(--font-display);font-size:1rem;color:var(--color-white);margin-top:0.4rem;">Visibilidad</div>
+          <div style="font-size:0.8rem;color:var(--color-muted-2);">El contenido te encuentra nuevas audiencias</div>
+        </div>
+        <div style="width:2px;height:20px;background:var(--color-gold);opacity:0.4;"></div>
+        <div class="fade-in" style="background:var(--color-surface); border:1px solid var(--color-border); border-radius:0; padding:1.5rem 2rem; width:90%; text-align:center; border-top:none; border-bottom:none;">
+          <div style="font-size:1.5rem;">🤝</div>
+          <div style="font-family:var(--font-display);font-size:1rem;color:var(--color-white);margin-top:0.4rem;">Confianza</div>
+          <div style="font-size:0.8rem;color:var(--color-muted-2);">El valor constante genera relación y credibilidad</div>
+        </div>
+        <div style="width:2px;height:20px;background:var(--color-gold);opacity:0.4;"></div>
+        <div class="fade-in" style="background:var(--color-surface); border:1px solid var(--color-border); border-radius:0; padding:1.5rem 2rem; width:80%; text-align:center; border-top:none; border-bottom:none;">
+          <div style="font-size:1.5rem;">💬</div>
+          <div style="font-family:var(--font-display);font-size:1rem;color:var(--color-white);margin-top:0.4rem;">Conversación</div>
+          <div style="font-size:0.8rem;color:var(--color-muted-2);">DMs, comentarios y consultas orgánicas</div>
+        </div>
+        <div style="width:2px;height:20px;background:var(--color-gold);opacity:0.4;"></div>
+        <div class="fade-in" style="background:linear-gradient(135deg,rgba(201,168,76,0.15),rgba(201,168,76,0.05)); border:1px solid var(--color-gold); border-radius:0 0 6px 6px; padding:1.5rem 2rem; width:70%; text-align:center; border-top:none;">
+          <div style="font-size:1.5rem;">💰</div>
+          <div style="font-family:var(--font-display);font-size:1.1rem;color:var(--color-gold);margin-top:0.4rem;font-weight:700;">Cliente Cerrado</div>
+          <div style="font-size:0.8rem;color:var(--color-muted-2);">Ventas sin perseguir a nadie</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       14 — GRÁFICO DE CRECIMIENTO
+       ═══════════════════════════════════════════ -->
+  <section class="section section--dark-alt" id="chart-section">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">Proyección de Crecimiento</span>
+        <h2 class="section-title">El sistema vs<br>el <em>caos</em></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          La diferencia entre crecer con un sistema y publicar sin estrategia es exponencial. Los primeros 90 días son críticos.
+        </p>
+      </div>
+      <div class="chart-wrap">
+        <canvas id="growth-chart"></canvas>
+      </div>
+      <p style="font-size:0.75rem; color:var(--color-muted); margin-top:1rem; font-family:var(--font-mono);">* Proyección basada en resultados promedio de clientes del programa.</p>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       15 — ESTRUCTURA DEL PROGRAMA
+       ═══════════════════════════════════════════ -->
+  <section class="section" id="program-section">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">El Programa</span>
+        <h2 class="section-title">Social Growth:<br>6 módulos para<br><em>dominarlo todo</em></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          Un recorrido completo, desde los fundamentos de tu marca hasta la monetización y escala de tu presencia digital.
+        </p>
+      </div>
+
+      <div class="grid-3" id="modules-grid">
+        <div class="module-card fade-in">
+          <div class="module-num">MÓDULO 01</div>
+          <h3 class="module-title">Fundamentos de Marca Personal</h3>
+          <div class="module-items">
+            <div class="module-item">Definición de nicho y audiencia</div>
+            <div class="module-item">Propuesta de valor única</div>
+            <div class="module-item">Narrativa personal y storytelling</div>
+          </div>
+        </div>
+        <div class="module-card fade-in">
+          <div class="module-num">MÓDULO 02</div>
+          <h3 class="module-title">Producción de Contenido</h3>
+          <div class="module-items">
+            <div class="module-item">Guiones que enganchan</div>
+            <div class="module-item">Técnicas de grabación básica</div>
+            <div class="module-item">Edición profesional</div>
+          </div>
+        </div>
+        <div class="module-card fade-in">
+          <div class="module-num">MÓDULO 03</div>
+          <h3 class="module-title">Algoritmos & Viralización</h3>
+          <div class="module-items">
+            <div class="module-item">Cómo funciona TikTok, IG y YT</div>
+            <div class="module-item">Hooks irresistibles</div>
+            <div class="module-item">Estrategias de retención</div>
+          </div>
+        </div>
+        <div class="module-card fade-in">
+          <div class="module-num">MÓDULO 04</div>
+          <h3 class="module-title">Autoridad & Posicionamiento</h3>
+          <div class="module-items">
+            <div class="module-item">SEO para redes sociales</div>
+            <div class="module-item">Colaboraciones estratégicas</div>
+            <div class="module-item">PR digital</div>
+          </div>
+        </div>
+        <div class="module-card fade-in">
+          <div class="module-num">MÓDULO 05</div>
+          <h3 class="module-title">Conversión & Ventas</h3>
+          <div class="module-items">
+            <div class="module-item">De seguidor a cliente</div>
+            <div class="module-item">DM selling</div>
+            <div class="module-item">Ofertas irresistibles</div>
+          </div>
+        </div>
+        <div class="module-card fade-in">
+          <div class="module-num">MÓDULO 06</div>
+          <h3 class="module-title">Escala & Automatización</h3>
+          <div class="module-items">
+            <div class="module-item">Sistemas de contenido</div>
+            <div class="module-item">Delegación inteligente</div>
+            <div class="module-item">Publicidad paga</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       16 — BENEFICIOS
+       ═══════════════════════════════════════════ -->
+  <section class="section section--dark-alt" id="benefits-section">
+    <div class="container" style="display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center;">
+      <div>
+        <span class="section-label">Beneficios</span>
+        <h2 class="section-title">Todo lo que<br>incluye el<br><em>sistema</em></h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle" style="max-width:100%;">
+          No solo te doy conocimiento. Te doy implementación real, acompañamiento y las herramientas para que el cambio sea tangible desde el primer mes.
+        </p>
+      </div>
+
+      <div>
+        <div class="checklist" id="benefits-list" data-stagger="0.08">
+          <div class="checklist-item">Sistema probado con casos reales</div>
+          <div class="checklist-item">Acompañamiento personalizado</div>
+          <div class="checklist-item">Edición y producción profesional incluida</div>
+          <div class="checklist-item">Estrategia de viralización personalizada</div>
+          <div class="checklist-item">Guiones y estructura de contenido</div>
+          <div class="checklist-item">Análisis de métricas semanal</div>
+          <div class="checklist-item">Acceso a comunidad privada</div>
+          <div class="checklist-item">Soporte directo por WhatsApp</div>
+        </div>
+      </div>
+    </div>
+    <style>
+      @media(max-width:768px) {
+        #benefits-section .container { grid-template-columns:1fr !important; gap:3rem !important; }
+      }
+    </style>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       17 — PARA QUIÉN ES
+       ═══════════════════════════════════════════ -->
+  <section class="section" id="forwho-section">
+    <div class="container">
+      <div class="section-intro">
+        <span class="section-label">Para Quién</span>
+        <h2 class="section-title">Este programa<br>es para <em>ti</em> si...</h2>
+        <div class="section-divider"></div>
+        <p class="section-subtitle">
+          Social Growth está diseñado para profesionales que tienen algo valioso que decirle al mundo y quieren que el mundo los escuche.
+        </p>
+      </div>
+
+      <div class="grid-3" id="forwho-grid">
+        <div class="forwho-card fade-in">
+          <span class="forwho-icon">💼</span>
+          <h3 class="forwho-role">Profesional Independiente</h3>
+          <p class="forwho-desc">Abogados, psicólogos, consultores que quieren clientes inbound.</p>
+        </div>
+        <div class="forwho-card fade-in">
+          <span class="forwho-icon">🎯</span>
+          <h3 class="forwho-role">Coach & Mentor</h3>
+          <p class="forwho-desc">Que quieren llenar programas y talleres sin publicidad paga.</p>
+        </div>
+        <div class="forwho-card fade-in">
+          <span class="forwho-icon">🎵</span>
+          <h3 class="forwho-role">Artista & Creador</h3>
+          <p class="forwho-desc">Músicos, actores y creadores que buscan visibilidad real.</p>
+        </div>
+        <div class="forwho-card fade-in">
+          <span class="forwho-icon">🚀</span>
+          <h3 class="forwho-role">Emprendedor</h3>
+          <p class="forwho-desc">Dueños de negocio que quieren que su marca personal impulse las ventas.</p>
+        </div>
+        <div class="forwho-card fade-in">
+          <span class="forwho-icon">📚</span>
+          <h3 class="forwho-role">Docente & Formador</h3>
+          <p class="forwho-desc">Que quieren monetizar su conocimiento en cursos y mentoría.</p>
+        </div>
+        <div class="forwho-card fade-in">
+          <span class="forwho-icon">🌐</span>
+          <h3 class="forwho-role">Cualquier Persona</h3>
+          <p class="forwho-desc">Que quiera volverse referente en su industria y generar oportunidades.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       18 — RESULTADOS ESPERADOS
+       ═══════════════════════════════════════════ -->
+  <section class="section section--dark-alt" id="results-section">
+    <div class="container" style="text-align:center; max-width:800px; margin:0 auto;">
+      <span class="section-label">Resultados Esperados</span>
+      <h2 class="section-title">¿Qué puedes esperar<br>en <em>90 días</em>?</h2>
+      <div class="section-divider" style="margin:1.5rem auto;"></div>
+
+      <div class="grid-2" style="margin-top:3rem; text-align:left;" data-stagger="0.1">
+        <div class="card fade-in">
+          <div style="font-family:var(--font-display);font-size:2rem;color:var(--color-gold);font-weight:900;margin-bottom:0.5rem;">Mes 1</div>
+          <div class="checklist">
+            <div class="checklist-item">Marca personal definida y publicada</div>
+            <div class="checklist-item">Primeros 500–2K seguidores orgánicos</div>
+            <div class="checklist-item">Sistema de publicación funcionando</div>
+          </div>
+        </div>
+        <div class="card fade-in">
+          <div style="font-family:var(--font-display);font-size:2rem;color:var(--color-gold);font-weight:900;margin-bottom:0.5rem;">Mes 2</div>
+          <div class="checklist">
+            <div class="checklist-item">Primer video con alcance viral (10K+)</div>
+            <div class="checklist-item">Consultas orgánicas por redes</div>
+            <div class="checklist-item">Posicionamiento inicial en tu nicho</div>
+          </div>
+        </div>
+        <div class="card fade-in">
+          <div style="font-family:var(--font-display);font-size:2rem;color:var(--color-gold);font-weight:900;margin-bottom:0.5rem;">Mes 3</div>
+          <div class="checklist">
+            <div class="checklist-item">5K–15K seguidores consolidados</div>
+            <div class="checklist-item">Primeros clientes desde redes</div>
+            <div class="checklist-item">Referente visible en tu área</div>
+          </div>
+        </div>
+        <div class="card fade-in">
+          <div style="font-family:var(--font-display);font-size:2rem;color:var(--color-gold);font-weight:900;margin-bottom:0.5rem;">Mes 6+</div>
+          <div class="checklist">
+            <div class="checklist-item">Canal digital que genera clientes solo</div>
+            <div class="checklist-item">Oportunidades mediáticas y colaboraciones</div>
+            <div class="checklist-item">Ingresos escalables desde tu contenido</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       19 — LLAMADO A LA ACCIÓN / CIERRE
+       ═══════════════════════════════════════════ -->
+  <section class="section closing closing-section" id="cta-section" style="min-height:100vh; justify-content:center; align-items:center; text-align:center; overflow:hidden; position:relative;">
+
+    <!-- Background -->
+    <div style="
+      position:absolute; inset:0; pointer-events:none; z-index:0;
+      background: radial-gradient(ellipse 80% 70% at 50% 100%, rgba(201,168,76,0.07) 0%, transparent 70%);
+    "></div>
+
+    <div class="container" style="position:relative; z-index:1; max-width:700px; margin:0 auto;">
+      <div class="closing__logo">SG</div>
+
+      <div class="gold-line">
+        <span>Social Growth</span>
+      </div>
+
+      <p class="closing__tagline">El sistema que convierte profesionales en referentes digitales</p>
+
+      <h2 style="font-family:var(--font-display); font-size:clamp(2rem,5vw,3.5rem); color:var(--color-white); font-weight:900; margin:2rem 0 1rem; line-height:1.1;">
+        Es tu momento de<br><em style="color:var(--color-gold); font-style:normal;">ser visible</em>
+      </h2>
+
+      <p style="color:var(--color-muted-2); max-width:520px; margin:0 auto 2.5rem; line-height:1.7;">
+        El mundo no espera al más preparado. Espera al que se atreve a aparecer. Hoy puedes dar el primer paso para construir la marca personal que siempre quisiste.
+      </p>
+
+      <div class="closing__ctas" style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+        <a href="https://wa.me/56900000000?text=Hola!%20Me%20interesa%20el%20programa%20Social%20Growth" target="_blank" rel="noopener" class="btn-primary" style="font-size:1.05rem; padding:1.1rem 2.75rem;">
+          💬 Quiero comenzar ahora
+        </a>
+        <a href="#problem-section" class="btn-secondary">
+          Ver el programa ↑
+        </a>
+      </div>
+
+      <div style="margin-top:3rem; padding-top:2rem; border-top:1px solid var(--color-border);">
+        <div class="platform-strip" style="justify-content:center;">
+          <span class="platform-tag">📱 TikTok</span>
+          <span class="platform-tag">📸 Instagram</span>
+          <span class="platform-tag">▶️ YouTube</span>
+          <span class="platform-tag">📺 Medios</span>
+        </div>
+        <p style="font-size:0.75rem; color:var(--color-muted); margin-top:1.5rem; font-family:var(--font-mono); letter-spacing:0.05em;">
+          © 2025 Social Growth — Todos los derechos reservados
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       SCRIPTS
+       ═══════════════════════════════════════════ -->
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.3/chart.umd.min.js"></script>
+
+  <!-- Shared core -->
+  <script src="/shared/js/core.js"></script>
+
+  <!-- Presentation logic -->
+  <script src="/brands/social-growth/js/main.js"></script>
+
+</body>
+</html>

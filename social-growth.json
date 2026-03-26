@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "brand": "Social Growth",
+    "tagline": "Construye tu marca personal de alto impacto",
+    "subtitle": "El sistema que convierte profesionales en referentes digitales",
+    "author": "Tu Nombre",
+    "year": "2025"
+  },
+  "stats": [
+    { "value": 850000, "suffix": "+", "label": "Vistas en TikTok", "prefix": "" },
+    { "value": 3, "suffix": "", "label": "Medios de comunicación", "prefix": "" },
+    { "value": 47, "suffix": "+", "label": "Clientes posicionados", "prefix": "" },
+    { "value": 5, "suffix": "x", "label": "Crecimiento promedio", "prefix": "" }
+  ],
+  "problems": [
+    { "icon": "👁️", "title": "Invisible en internet", "desc": "Tienes el talento pero nadie lo ve. Tu competencia aparece primero en Google y redes." },
+    { "icon": "😰", "title": "Miedo a la cámara", "desc": "Sabes que deberías publicar pero el bloqueo mental te paraliza cada vez que intentas." },
+    { "icon": "📉", "title": "Sin sistema de contenido", "desc": "Publicas de vez en cuando sin estrategia y el algoritmo te ignora." },
+    { "icon": "💸", "title": "Clientes que no llegan", "desc": "Tu agenda depende del boca a boca. No tienes un canal digital que trabaje 24/7 por ti." }
+  ],
+  "opportunities": [
+    { "stat": "4.9B", "label": "usuarios en redes sociales globalmente" },
+    { "stat": "73%", "label": "de compradores investigan en redes antes de contratar" },
+    { "stat": "10x", "label": "más confianza genera una marca personal vs publicidad" },
+    { "stat": "$0", "label": "costo de entrada para empezar a posicionarte hoy" }
+  ],
+  "credentials": [
+    { "icon": "📺", "title": "Chilevisión me llamó", "desc": "Gracias al posicionamiento en redes sociales, el canal nacional se acercó para una colaboración." },
+    { "icon": "🎙️", "title": "Entrevista exclusiva", "desc": "Logré entrevistar a Martín de los Santos, el hombre más buscado en Chile, gracias a mi marca digital." },
+    { "icon": "⚖️", "title": "Abogado viral", "desc": "Trabajé con un abogado que logró videos virales y comenzó a recibir clientes directamente desde TikTok." },
+    { "icon": "🌟", "title": "Figuras públicas", "desc": "He gestionado redes de artistas, emprendedores y profesionales con audiencias de alto valor." }
+  ],
+  "cases": [
+    {
+      "name": "Abogado Penalista",
+      "niche": "Derecho Penal",
+      "platform": "TikTok + Instagram",
+      "result": "De 0 a 12K seguidores en 90 días. 3 clientes cerrados desde redes.",
+      "metric": "12K",
+      "metricLabel": "seguidores en 3 meses"
+    },
+    {
+      "name": "Coach de Vida",
+      "niche": "Desarrollo Personal",
+      "platform": "Instagram + YouTube",
+      "result": "Posicionada como referente. Llena sus talleres vía Instagram sin pauta.",
+      "metric": "100%",
+      "metricLabel": "talleres llenos orgánicamente"
+    },
+    {
+      "name": "Dueño de Negocio",
+      "niche": "Gastronomía",
+      "platform": "TikTok",
+      "result": "Video viral con 400K vistas. Fila de espera en su local.",
+      "metric": "400K",
+      "metricLabel": "vistas en un solo video"
+    }
+  ],
+  "errors": [
+    "Publicar sin estrategia ni calendario editorial",
+    "Copiar lo que hace la competencia",
+    "Hablar de tu producto en vez de educar y entretener",
+    "Tener miedo de mostrar tu personalidad real",
+    "No tener un nicho claro ni mensaje diferenciador",
+    "Ignorar los comentarios y no construir comunidad",
+    "Abandonar antes de los 90 días críticos"
+  ],
+  "system": [
+    { "step": "01", "title": "Identidad de Marca", "desc": "Definimos tu nicho, propuesta única de valor, tono de voz y audiencia ideal." },
+    { "step": "02", "title": "Estrategia de Contenido", "desc": "Creamos tu calendario editorial con formatos probados para cada plataforma." },
+    { "step": "03", "title": "Producción & Edición", "desc": "Grabamos, editamos y optimizamos tu contenido para el algoritmo y la audiencia." },
+    { "step": "04", "title": "Publicación & SEO", "desc": "Títulos, hashtags, horarios y descripciones optimizadas para el alcance máximo." },
+    { "step": "05", "title": "Crecimiento & Análisis", "desc": "Medimos, iteramos y escalamos lo que funciona. Datos sin suposiciones." },
+    { "step": "06", "title": "Monetización", "desc": "Convertimos tu audiencia en clientes con embudos simples y llamadas a la acción." }
+  ],
+  "programModules": [
+    { "num": "01", "title": "Fundamentos de Marca Personal", "items": ["Definición de nicho y audiencia", "Propuesta de valor única", "Narrativa personal y storytelling"] },
+    { "num": "02", "title": "Producción de Contenido", "items": ["Guiones que enganchan", "Técnicas de grabación básica", "Edición profesional"] },
+    { "num": "03", "title": "Algoritmos & Viralización", "items": ["Cómo funciona TikTok, IG y YT", "Hooks irresistibles", "Estrategias de retención"] },
+    { "num": "04", "title": "Autoridad & Posicionamiento", "items": ["SEO para redes sociales", "Colaboraciones estratégicas", "PR digital"] },
+    { "num": "05", "title": "Conversión & Ventas", "items": ["De seguidor a cliente", "DM selling", "Ofertas irresistibles"] },
+    { "num": "06", "title": "Escala & Automatización", "items": ["Sistemas de contenido", "Delegación inteligente", "Publicidad paga"] }
+  ],
+  "forWho": [
+    { "icon": "💼", "role": "Profesional Independiente", "desc": "Abogados, psicólogos, consultores que quieren clientes inbound." },
+    { "icon": "🎯", "role": "Coach & Mentor", "desc": "Que quieren llenar programas y talleres sin publicidad paga." },
+    { "icon": "🎵", "role": "Artista & Creador", "desc": "Músicos, actores y creadores que buscan visibilidad real." },
+    { "icon": "🚀", "role": "Emprendedor", "desc": "Dueños de negocio que quieren que su marca personal impulse las ventas." },
+    { "icon": "📚", "role": "Docente & Formador", "desc": "Que quieren monetizar su conocimiento en cursos y mentoría." },
+    { "icon": "🌐", "role": "Cualquier persona", "desc": "Que quiera volverse referente en su industria y generar oportunidades." }
+  ],
+  "benefits": [
+    "Sistema probado con casos reales",
+    "Acompañamiento personalizado",
+    "Edición y producción profesional incluida",
+    "Estrategia de viralización personalizada",
+    "Guiones y estructura de contenido",
+    "Análisis de métricas semanal",
+    "Acceso a comunidad privada",
+    "Soporte directo por WhatsApp"
+  ],
+  "chartData": {
+    "labels": ["Mes 1", "Mes 2", "Mes 3", "Mes 4", "Mes 5", "Mes 6"],
+    "withProgram": [100, 800, 2500, 6000, 12000, 25000],
+    "withoutProgram": [100, 200, 300, 500, 700, 1000]
+  }
+}
